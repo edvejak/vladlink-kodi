@@ -1,0 +1,28 @@
+# Kodi Media Center language file
+# Addon Name: Vladlink cameras
+# Addon id: plugin.video.vladlink
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru_RU\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "#30000"
+msgid "General"
+msgstr "Основные"
+
+msgctxt "#30001"
+msgid "Cities (Name|slug, one per line)"
+msgstr "Города (Название|slug, по одному в строке)"
+
+msgctxt "#30002"
+msgid "Cache lifetime, minutes"
+msgstr "Время жизни кэша, минут"
+
+msgctxt "#30010"
+msgid "Diagnostics"
+msgstr "Диагностика"
+
+msgctxt "#30003"
+msgid "Use inputstream.adaptive for HLS"
+msgstr "Использовать inputstream.adaptive для HLS"

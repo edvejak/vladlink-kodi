@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.vladlink" name="Владлинк — городские камеры" version="1.4.0" provider-name="community">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="main.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py" start="startup"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="ru_RU">Онлайн-камеры Владлинк (Владивосток, Артём, Уссурийск и др.)</summary>
+    <description lang="ru_RU">Просмотр городских веб-камер vladlink.ru в Kodi. Неофициальный аддон.</description>
+    <platform>all</platform>
+    <license>MIT</license>
+    <assets><icon>icon.png</icon></assets>
+  </extension>
+</addon>
